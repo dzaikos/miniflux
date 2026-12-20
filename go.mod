@@ -14,7 +14,7 @@ require (
 	github.com/tdewolff/minify/v2 v2.25.0
 	golang.org/x/crypto v0.61.0
 	golang.org/x/image v0.49.0
-	golang.org/x/net v0.64.0
+	golang.org/x/net v0.65.0
 	golang.org/x/oauth2 v0.38.0
 	golang.org/x/term v0.49.0
 	golang.org/x/text v0.45.0
